@@ -1,0 +1,6 @@
+Latihan Git Collaboration
+
+Owner: yusufsecond
+Collaborator: utcupp
+
+Repository ini digunakan untuk latihan Git Source Control.

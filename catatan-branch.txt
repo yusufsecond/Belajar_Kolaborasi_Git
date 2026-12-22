@@ -1,0 +1,4 @@
+Branch merupakan cabang dalam Git.
+
+Branch digunakan agar kita dapat mengerjakan perubahan
+tanpa langsung mengubah branch utama.

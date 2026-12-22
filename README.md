@@ -1,3 +1,3 @@
 # Belajar_Kolaborasi_Git
 
-Status: Repository ini dikelola oleh owner yusufsecond.
+Status: Repository ini dikerjakan bersama oleh owner yusufsecond dan collaborator utcupp.
